@@ -1,4 +1,4 @@
-# Lab: Similarity Search on Employee Records using Python and ChromaDB
+# Similarity Search on Employee Records using Python and ChromaDB
 
 ## 📌 Aim
 To implement similarity search on employee records using Python and ChromaDB by generating vector embeddings, storing employee information, and retrieving similar records based on a given query.
